@@ -1,0 +1,28 @@
+/* Verde Olivo (@verdeolivo.ok) — Design Tokens */
+:root {
+  /* Palette */
+  --vo-olive-primary: #384808;
+  --vo-olive-dark: #232B06;
+  --vo-cream-base: #F8F0E0;
+  --vo-ivory-light: #FFFDF7;
+  --vo-leaf-green: #709A23;
+  --vo-citrus-orange: #FD9400;
+  --vo-avocado-gold: #D0A92F;
+  --vo-wood-natural: #D2BEA0;
+
+  /* Semantic Contrast Tokens (WCAG) */
+  --on-cta: #232B06; /* Badges/precios sobre #FD9400 (usar #384808 solo en texto grande/bold) */
+  --on-leaf: #232B06; /* Badges sobre #709A23 (siempre en bold) */
+  --on-primary: #F8F0E0; /* Texto sobre botones CTA #384808 */
+  --on-base: #232B06; /* Texto principal sobre #F8F0E0 */
+
+  /* Typography */
+  --vo-font-display: 'Fraunces', 'Playfair Display', Georgia, serif;
+  --vo-font-script: 'Pacifico', 'Dancing Script', cursive;
+  --vo-font-sans: 'Plus Jakarta Sans', 'Montserrat', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Spacing */
+  --vo-radius-card: 24px;
+  --vo-radius-pill: 9999px;
+  --vo-shadow-soft: 0 12px 32px rgba(56, 72, 8, 0.10);
+}
