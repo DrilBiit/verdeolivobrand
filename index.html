@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
   <title>Verde Olivo — Brand Book Vivo</title>
   <link rel="icon" type="image/svg+xml" href="./assets/logo/logo_simplificado.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,6 +20,7 @@
        Easing: cubic-bezier(0.22, 1, 0.36, 1)
        ============================================================ */
     :root {
+      color-scheme: light only;
       --ease-organic: cubic-bezier(0.22, 1, 0.36, 1);
       --dur-fast: 220ms;
       --dur-base: 360ms;
@@ -84,7 +86,8 @@
       width: clamp(128px, 16vw, 188px);
       aspect-ratio: 1;
       border-radius: 50%;
-      padding: 10px;
+      padding: 6px;
+      overflow: hidden;
       background: var(--vo-surface);
       border: 1px solid var(--vo-border-soft);
       box-shadow: var(--vo-shadow-soft);
@@ -100,6 +103,7 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      border-radius: 50%;
     }
 
     .hero-copy {
@@ -1216,8 +1220,8 @@
   <!-- ======================== HERO ======================== -->
   <header class="hero">
     <div class="container hero-inner">
-      <div class="hero-seal-wrap" aria-hidden="true">
-        <img src="./assets/logo/a_una_tinta_verde.svg" alt="" />
+      <div class="hero-seal-wrap">
+        <img src="./assets/logo/verde_olivo_logo.svg" alt="Logo principal Verde Olivo" />
       </div>
       <div class="hero-copy">
         <span class="hero-eyebrow">Brand Book Vivo · @verdeolivo.ok</span>
